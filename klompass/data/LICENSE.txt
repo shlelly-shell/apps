@@ -1,0 +1,42 @@
+LICENCE OF THE KLOMPASS TOILET LIST
+
+The databases toilets.json and places.json are made available under the Open
+Database License (ODbL) 1.0: https://opendatacommons.org/licenses/odbl/1-0/
+Any rights in individual contents of the databases are licensed under the
+Database Contents License 1.0: https://opendatacommons.org/licenses/dbcl/1-0/
+Both apply to what the maker of this list and OpenStreetMap can license.
+Contents from the other sources below keep their own terms as well.
+
+You may use, copy, change and share the databases, also commercially, if you
+- name the sources below and this licence,
+- share a changed database that you use publicly under the ODbL too,
+- keep these notices.
+
+SOURCES
+
+(1) © OpenStreetMap contributors, https://www.openstreetmap.org/copyright
+    Open Database License (ODbL) 1.0. Changed: gaps filled, toilets added,
+    corrected and left out.
+
+(2) Overture Maps Foundation, https://overturemaps.org
+    The OpenStreetMap data was taken from Overture's releases (themes base and
+    divisions, ODbL). Overture also names: © Microsoft - Maps Entity Variant
+    Names. Some positions in places.json come from its places theme (CDLA
+    Permissive 2.0, https://cdla.dev/permissive-2-0/; part of the theme is under
+    Apache License 2.0, https://www.apache.org/licenses/LICENSE-2.0).
+
+(3) Datenquelle: dl-de/by-2-0: Landeshauptstadt München – Kommunalreferat – GeodatenService – www.geodatenservice-muenchen.de
+    Data set "WC-Standorte der Landeshauptstadt München",
+    https://opendata.muenchen.de/dataset/wc_finder
+    Data licence Germany - attribution - version 2.0,
+    https://www.govdata.de/dl-de/by-2-0
+    The data was changed: stalls grouped into toilets, merged with
+    OpenStreetMap, corrected and supplemented. Whoever passes on contents from
+    this source has to pass on this notice with them.
+    The city does not endorse this list or the app.
+
+(4) Single facts from the websites listed in the field "sources" of each toilet.
+
+NO WARRANTY
+
+The data comes without any warranty. It can be wrong, incomplete or out of date.
